@@ -1,0 +1,49 @@
+<!-- 3. Program to apply animations to ng-show and ng-hide. -->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS ng-show and ng-hide Animation</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-animate.js"></script>
+    <style>
+        .box {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            text-align: center;
+            line-height: 100px;
+            margin-top: 20px;
+            transition: all 0.5s ease;
+        }
+
+        .ng-hide {
+            opacity: 0;
+            transform: scale(0.5);
+        }
+
+        .ng-hide-remove, .ng-hide-add {
+            display: block !important;
+        }
+    </style>
+</head>
+<body ng-controller="myCtrl">
+
+    <h2>AngularJS Animation using ng-show / ng-hide</h2>
+
+    <button ng-click="showBox = !showBox">
+        {{ showBox ? 'Hide' : 'Show' }} Box
+    </button>
+
+    <div class="box" ng-show="showBox">
+        Animated Box
+    </div>
+
+    <script>
+        var app = angular.module("myApp", ["ngAnimate"]);
+        app.controller("myCtrl", function($scope) {
+            $scope.showBox = true;
+        });
+    </script>
+
+</body>
+</html>

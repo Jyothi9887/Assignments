@@ -1,0 +1,35 @@
+<!-- 4. Create a Counter with the help of getter and setter accessors. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter using Getter and Setter</title>
+    <script>
+        const counter = {
+            _count: 0,
+
+            get value() {
+                return this._count;
+            },
+
+            set value(val) {
+                this._count = val;
+            }
+        };
+
+        function incrementCounter() {
+            counter.value = counter.value + 1;
+            document.getElementById("result").innerHTML = counter.value;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Counter using Getter and Setter</h2>
+
+    <p>Counter Value: <span id="result">0</span></p>
+
+    <button onclick="incrementCounter()">Increment</button>
+
+</body>
+</html>

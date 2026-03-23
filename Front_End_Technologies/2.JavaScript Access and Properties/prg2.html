@@ -1,0 +1,38 @@
+<!-- 2. Invoke a function using call() and apply(). Also Spot the difference between them. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>call() and apply() Example</title>
+    <script>
+        const person = {
+            fullName: function(city, country) {
+                return this.firstName + " " + this.lastName + " from " + city + ", " + country;
+            }
+        };
+
+        const person1 = {
+            firstName: "Jyothi",
+            lastName: "Vare"
+        };
+
+        function showResult() {
+            let result1 = person.fullName.call(person1, "Vijayawada", "India");
+            let result2 = person.fullName.apply(person1, ["Hyderabad", "India"]);
+
+            document.getElementById("output1").innerHTML = "Using call(): " + result1;
+            document.getElementById("output2").innerHTML = "Using apply(): " + result2;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>call() and apply() Example</h2>
+
+    <button onclick="showResult()">Show Result</button>
+
+    <p id="output1"></p>
+    <p id="output2"></p>
+
+</body>
+</html>

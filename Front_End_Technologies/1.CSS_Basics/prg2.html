@@ -1,0 +1,33 @@
+<!--(2) Create a page with background-color and background-image (image should not scroll + specify size)-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Image Example</title>
+    <style>
+        body {
+            background-color: lightblue;
+            background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+            background-repeat: no-repeat;
+            background-size: cover;      /* Size of image */
+            background-attachment: fixed; /* Image does not scroll */
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 100px;
+        }
+
+        p {
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Background Image Example</h1>
+    <p>The background image stays fixed when the page scrolls.</p>
+    <br><br><br><br><br><br><br><br><br><br>
+    <p>Scroll the page and see the fixed background.</p>
+</body>
+</html>

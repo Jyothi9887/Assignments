@@ -1,0 +1,26 @@
+<!--(1) Program to evaluate expressions using {{ }} and change background color of text box-->
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+    <title>AngularJS Expression Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="num1=10; num2=20; color='lightblue'">
+
+    <h2>AngularJS Expression Example</h2>
+
+    <p>Number 1 = {{num1}}</p>
+    <p>Number 2 = {{num2}}</p>
+    <p>Sum = {{num1 + num2}}</p>
+
+    <h3>Change Background Color of Text Box</h3>
+
+    Enter Color:
+    <input type="text" ng-model="color" placeholder="e.g. yellow, red, lightgreen">
+
+    <br><br>
+
+    <input type="text" ng-style="{'background-color': color}" placeholder="Background changes here">
+
+</body>
+</html>

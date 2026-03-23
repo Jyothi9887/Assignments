@@ -1,0 +1,25 @@
+<!-- 3. Write a program for COUNTER. Whenever we click on a "Count" button, value should increment. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Counter</title>
+    <script>
+        let count = 0;
+
+        function incrementCounter() {
+            count++;
+            document.getElementById("counterValue").innerHTML = count;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Counter Program</h2>
+
+    <p>Counter Value: <span id="counterValue">0</span></p>
+
+    <button onclick="incrementCounter()">Count</button>
+
+</body>
+</html>

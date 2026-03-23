@@ -1,0 +1,18 @@
+<!--(5) Program with variable hoisting (initialization first then declaration)-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Variable Hoisting Example</title>
+</head>
+<body>
+    <h2>JavaScript Variable Hoisting</h2>
+    <p id="output"></p>
+
+    <script>
+        x = 10;   // Initialization before declaration
+        var x;    // Declaration
+
+        document.getElementById("output").innerHTML = "Value of x is: " + x;
+    </script>
+</body>
+</html>

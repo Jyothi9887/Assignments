@@ -1,0 +1,37 @@
+<!-- 4. Write functions to set a cookie, get a cookie and check a cookie in a single program. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cookie Example</title>
+    <script>
+        function setCookie() {
+            document.cookie = "username=Jyothi; expires=Fri, 31 Dec 2026 12:00:00 UTC; path=/";
+            alert("Cookie has been set!");
+        }
+
+        function getCookie() {
+            alert("Cookies: " + document.cookie);
+        }
+
+        function checkCookie() {
+            let user = document.cookie;
+
+            if (user != "") {
+                alert("Cookie exists: " + user);
+            } else {
+                alert("No cookie found!");
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Cookie Functions Example</h2>
+
+    <button onclick="setCookie()">Set Cookie</button>
+    <button onclick="getCookie()">Get Cookie</button>
+    <button onclick="checkCookie()">Check Cookie</button>
+
+</body>
+</html>

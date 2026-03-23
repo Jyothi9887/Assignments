@@ -1,0 +1,66 @@
+<!-- 2. Validate the form using required and email. Also apply a custom validation. -->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Form Validation</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <style>
+        .error {
+            color: red;
+        }
+        input.ng-invalid.ng-touched {
+            border: 2px solid red;
+        }
+        input.ng-valid.ng-touched {
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body ng-controller="myCtrl">
+
+    <h2>AngularJS Form Validation</h2>
+
+    <form name="myForm" novalidate>
+
+        <!-- Required Validation -->
+        <label>Name:</label>
+        <input type="text" name="name" ng-model="user.name" required>
+        <span class="error" ng-show="myForm.name.$touched && myForm.name.$error.required">
+            Name is required.
+        </span>
+        <br><br>
+
+        <!-- Email Validation -->
+        <label>Email:</label>
+        <input type="email" name="email" ng-model="user.email" required>
+        <span class="error" ng-show="myForm.email.$touched && myForm.email.$error.required">
+            Email is required.
+        </span>
+        <span class="error" ng-show="myForm.email.$touched && myForm.email.$error.email">
+            Invalid email format.
+        </span>
+        <br><br>
+
+        <!-- Custom Validation -->
+        <label>Username (min 5 characters):</label>
+        <input type="text" name="username" ng-model="user.username" ng-minlength="5" required>
+        <span class="error" ng-show="myForm.username.$touched && myForm.username.$error.required">
+            Username is required.
+        </span>
+        <span class="error" ng-show="myForm.username.$touched && myForm.username.$error.minlength">
+            Username must be at least 5 characters.
+        </span>
+        <br><br>
+
+        <button type="submit" ng-disabled="myForm.$invalid">Submit</button>
+    </form>
+
+    <script>
+        var app = angular.module("myApp", []);
+        app.controller("myCtrl", function($scope) {
+            $scope.user = {};
+        });
+    </script>
+
+</body>
+</html>

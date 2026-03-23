@@ -1,0 +1,48 @@
+<!-- 2. Create a select element with some options. Spot the difference between ng-options and ng-repeat by using both inside the program. -->
+
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>ng-options vs ng-repeat</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        select {
+            margin: 10px 0;
+            padding: 5px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body ng-controller="myCtrl">
+
+    <h2>ng-options Example</h2>
+    <select ng-model="selectedCity" ng-options="city for city in cities">
+        <option value="">-- Select City --</option>
+    </select>
+    <p>Selected using ng-options: {{selectedCity}}</p>
+
+    <hr>
+
+    <h2>ng-repeat Example</h2>
+    <select ng-model="selectedCity2">
+        <option value="">-- Select City --</option>
+        <option ng-repeat="city in cities" value="{{city}}">
+            {{city}}
+        </option>
+    </select>
+    <p>Selected using ng-repeat: {{selectedCity2}}</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.controller("myCtrl", function($scope) {
+            $scope.cities = ["Vijayawada", "Hyderabad", "Guntur", "Vizag"];
+        });
+    </script>
+
+</body>
+</html>

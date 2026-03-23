@@ -1,0 +1,99 @@
+<!--(2) Apply visibility and display properties-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visibility and Display Example</title>
+    <style>
+        .box {
+            padding: 10px;
+            margin: 10px;
+            background-color: lightgray;
+            border: 1px solid black;
+        }
+
+        .hidden-box {
+            visibility: hidden;
+        }
+
+        .visible-box {
+            visibility: visible;
+        }
+
+        .none-box {
+            display: none;
+        }
+
+        .inline-box {
+            display: inline;
+            background-color: lightgreen;
+        }
+
+        .block-box {
+            display: block;
+            background-color: lightcoral;
+        }
+
+        .contents-box {
+            display: contents;
+        }
+
+        .list-item-box {
+            display: list-item;
+            margin-left: 40px;
+            background-color: lightyellow;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        .collapse-row {
+            visibility: collapse;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Visibility Example</h2>
+    <div class="box visible-box">This is visible</div>
+    <div class="box hidden-box">This is hidden (space remains)</div>
+
+    <h2>Display Example</h2>
+    <div class="box none-box">This is display none (not shown)</div>
+    <span class="inline-box">Inline Element</span>
+    <div class="block-box">Block Element</div>
+
+    <div class="contents-box">
+        <p style="background-color: lightblue;">This is inside display: contents</p>
+    </div>
+
+    <div class="list-item-box">This behaves like a list item</div>
+
+    <h2>Visibility Collapse Example (Table Row)</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Jyothi</td>
+        </tr>
+        <tr class="collapse-row">
+            <td>2</td>
+            <td>Hidden Row</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Ravi</td>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!--(4) Program that includes Angular API like angular.lowercase() and angular.uppercase()-->
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+    <title>AngularJS API Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body>
+
+    <h2>AngularJS API Example</h2>
+    <p id="output"></p>
+
+    <script>
+        var text = "AngularJS Filters";
+
+        // Using JavaScript built-in methods
+        var lowerText = text.toLowerCase();
+        var upperText = text.toUpperCase();
+
+        document.getElementById("output").innerHTML =
+            "Original Text: " + text + "<br>" +
+            "Lowercase: " + lowerText + "<br>" +
+            "Uppercase: " + upperText;
+    </script>
+
+</body>
+</html>

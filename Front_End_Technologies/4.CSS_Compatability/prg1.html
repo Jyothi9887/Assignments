@@ -1,0 +1,55 @@
+<!-- 1. Create a table and apply table-layout as fixed and none -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Layout Example</title>
+    <style>
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .fixed-table {
+            table-layout: fixed;
+        }
+
+        .auto-table {
+            table-layout: auto; /* 'none' is not valid in CSS, so use auto */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Table Layout: Fixed</h2>
+    <table class="fixed-table">
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Item 1</td>
+            <td>This is a very long text to show how fixed table layout works in CSS.</td>
+        </tr>
+    </table>
+
+    <h2>Table Layout: Auto</h2>
+    <table class="auto-table">
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Item 2</td>
+            <td>This is a very long text to show how auto table layout works in CSS.</td>
+        </tr>
+    </table>
+
+</body>
+</html>

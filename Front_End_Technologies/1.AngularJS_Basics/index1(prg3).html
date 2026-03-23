@@ -1,0 +1,26 @@
+<!--(3) Program using ng-model, ng-init, ng-repeat, and ng-include--><!DOCTYPE html>
+<html ng-app="">
+<head>
+    <title>AngularJS Directives Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="name='Jyothi'; fruits=['Apple','Banana','Mango']">
+
+    <h2>AngularJS Directives Example</h2>
+
+    <!-- ng-model -->
+    Enter your name:
+    <input type="text" ng-model="name">
+    <p>Hello, {{name}}</p>
+
+    <!-- ng-repeat -->
+    <h3>Fruits List:</h3>
+    <ul>
+        <li ng-repeat="fruit in fruits">{{fruit}}</li>
+    </ul>
+
+    <!-- ng-include -->
+    <div ng-include="'header.html'"></div>
+
+</body>
+</html>

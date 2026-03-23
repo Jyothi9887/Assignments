@@ -1,0 +1,26 @@
+<!--(2) Create an array of fruit names and sort in descending order on button click-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sort Fruits in Descending Order</title>
+</head>
+<body>
+    <h2>Fruit Sorting Example</h2>
+
+    <p id="before"></p>
+    <button onclick="sortFruits()">Sort Descending</button>
+    <p id="after"></p>
+
+    <script>
+        let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+
+        document.getElementById("before").innerHTML = "Before Sorting: " + fruits.join(", ");
+
+        function sortFruits() {
+            fruits.sort();      // Sort in ascending order
+            fruits.reverse();   // Reverse to descending order
+            document.getElementById("after").innerHTML = "After Sorting (Descending): " + fruits.join(", ");
+        }
+    </script>
+</body>
+</html>

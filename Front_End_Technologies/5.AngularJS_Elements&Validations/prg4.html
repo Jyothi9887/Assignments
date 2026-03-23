@@ -1,0 +1,40 @@
+<!-- 4. Program to show routing using ng-route. Also include $routeProvider and otherwise() into your program. -->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Routing Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+</head>
+<body>
+
+    <h2>AngularJS Routing Example</h2>
+
+    <a href="#!/home">Home</a> |
+    <a href="#!/about">About</a> |
+    <a href="#!/contact">Contact</a>
+
+    <div ng-view style="margin-top:20px; border:1px solid black; padding:10px;"></div>
+
+    <script>
+        var app = angular.module("myApp", ["ngRoute"]);
+
+        app.config(function($routeProvider) {
+            $routeProvider
+                .when("/home", {
+                    template: "<h3>Welcome to Home Page</h3><p>This is the home page.</p>"
+                })
+                .when("/about", {
+                    template: "<h3>About Us</h3><p>This is the about page.</p>"
+                })
+                .when("/contact", {
+                    template: "<h3>Contact Us</h3><p>This is the contact page.</p>"
+                })
+                .otherwise({
+                    redirectTo: "/home"
+                });
+        });
+    </script>
+
+</body>
+</html>

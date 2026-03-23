@@ -1,0 +1,21 @@
+<!-- 1. Add an event listener to a button. When we click on it it should display current date and time. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener Date and Time</title>
+</head>
+<body>
+
+    <h2>Display Current Date and Time</h2>
+    <button id="showBtn">Click Me</button>
+    <p id="result"></p>
+
+    <script>
+        document.getElementById("showBtn").addEventListener("click", function() {
+            document.getElementById("result").innerHTML = new Date();
+        });
+    </script>
+
+</body>
+</html>

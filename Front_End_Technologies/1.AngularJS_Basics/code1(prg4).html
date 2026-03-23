@@ -1,0 +1,40 @@
+<!--(4) What is Scope? Program with $scope and $rootScope--><!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>$scope and $rootScope Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body>
+
+    <div ng-controller="firstController">
+        <h2>First Controller</h2>
+        <p>$scope Message: {{localMessage}}</p>
+        <p>$rootScope Message: {{globalMessage}}</p>
+    </div>
+
+    <hr>
+
+    <div ng-controller="secondController">
+        <h2>Second Controller</h2>
+        <p>$scope Message: {{anotherMessage}}</p>
+        <p>$rootScope Message: {{globalMessage}}</p>
+    </div>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.run(function($rootScope) {
+            $rootScope.globalMessage = "This is a global message from $rootScope";
+        });
+
+        app.controller("firstController", function($scope) {
+            $scope.localMessage = "This is local data from firstController";
+        });
+
+        app.controller("secondController", function($scope) {
+            $scope.anotherMessage = "This is local data from secondController";
+        });
+    </script>
+
+</body>
+</html>

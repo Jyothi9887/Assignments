@@ -1,0 +1,51 @@
+<!-- 1. Include different form elements into your program like textbox, selectbox, checkbox and radiobutton -->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>Form Elements in AngularJS</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="myCtrl">
+
+    <h2>AngularJS Form Elements</h2>
+
+    <!-- Textbox -->
+    <label>Name:</label>
+    <input type="text" ng-model="user.name" placeholder="Enter your name"><br><br>
+
+    <!-- Selectbox -->
+    <label>Course:</label>
+    <select ng-model="user.course">
+        <option value="">Select Course</option>
+        <option value="B.Tech">B.Tech</option>
+        <option value="MCA">MCA</option>
+        <option value="MBA">MBA</option>
+    </select><br><br>
+
+    <!-- Checkbox -->
+    <label>
+        <input type="checkbox" ng-model="user.subscribe"> Subscribe to Newsletter
+    </label><br><br>
+
+    <!-- Radio Buttons -->
+    <label>Gender:</label>
+    <input type="radio" ng-model="user.gender" value="Male"> Male
+    <input type="radio" ng-model="user.gender" value="Female"> Female
+    <input type="radio" ng-model="user.gender" value="Other"> Other
+    <br><br>
+
+    <h3>Output:</h3>
+    <p><b>Name:</b> {{user.name}}</p>
+    <p><b>Course:</b> {{user.course}}</p>
+    <p><b>Subscribed:</b> {{user.subscribe}}</p>
+    <p><b>Gender:</b> {{user.gender}}</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+        app.controller("myCtrl", function($scope) {
+            $scope.user = {};
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!--(1) Table with black border and change color on hover-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Hover Color Change</title>
+    <style>
+        table {
+            border: 2px solid black;
+            border-collapse: collapse;
+            width: 60%;
+            margin: 50px auto;
+            text-align: center;
+            transition: background-color 0.5s;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        table:hover {
+            background-color: rgb(209, 46, 221);
+        }
+        td:hover{
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:center;">Table Hover Example</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Course</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Jyothi</td>
+            <td>HTML</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Hema Sri</td>
+            <td>CSS</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Anitha</td>
+            <td>Java Script</td>
+        </tr>
+    </table>
+
+</body>
+</html>

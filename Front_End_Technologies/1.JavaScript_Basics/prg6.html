@@ -1,0 +1,26 @@
+<!--(6) Use strict mode and understand undeclared variable error-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Strict Mode Example</title>
+</head>
+<body>
+    <h2>JavaScript Strict Mode Example</h2>
+    <p id="output"></p>
+
+    <script>
+        "use strict";
+
+        let message = "";
+
+        try {
+            y = 20; // Error: y is not declared
+            message = "Value of y is: " + y;
+        } catch (error) {
+            message = "Error: " + error.message;
+        }
+
+        document.getElementById("output").innerHTML = message;
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!--(5) Page with multiple background images and adjustable sizes-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Background Images</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+
+            /* Multiple background images */
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhxtx5uOH2FwWtC_-HAnN75PQqBFgfLF9D2w&s'), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5oI3Q-ggSZR_3jaRBIezkE-QzhaTe00IJ3w&s');
+
+            /* No repeat */
+            background-repeat: no-repeat, no-repeat;
+
+            /* Positions */
+            background-position: left top, right bottom;
+
+            /* Adjustable sizes */
+            background-size: 300px 300px, 550px 550px;
+
+            /* Fallback background color */
+            background-color: lightyellow;
+
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            padding-top: 180px;
+            color: darkblue;
+        }
+
+        p {
+            font-size: 20px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Multiple Background Images Example</h1>
+    <p>Two background images with different sizes and positions.</p>
+
+</body>
+</html>

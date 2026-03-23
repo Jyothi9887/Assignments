@@ -1,0 +1,32 @@
+<!-- 2. What is DOM (Document Object Model). Use ng-show, ng-hide and ng-disabled into your program. -->
+
+<!DOCTYPE html>
+<html ng-app="">
+<head>
+    <title>AngularJS DOM Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-init="showText=true; hideText=false; disableBtn=true">
+
+    <h2>DOM (Document Object Model) Example</h2>
+
+    <p>
+        DOM stands for Document Object Model. It represents the HTML document as a tree of objects.
+        JavaScript and AngularJS can access and manipulate HTML elements using the DOM.
+    </p>
+
+    <h3>Using ng-show</h3>
+    <input type="checkbox" ng-model="showText"> Show Paragraph
+    <p ng-show="showText">This paragraph is visible using ng-show.</p>
+
+    <h3>Using ng-hide</h3>
+    <input type="checkbox" ng-model="hideText"> Hide Paragraph
+    <p ng-hide="hideText">This paragraph is hidden using ng-hide.</p>
+
+    <h3>Using ng-disabled</h3>
+    <input type="checkbox" ng-model="disableBtn"> Disable Button
+    <br><br>
+    <button ng-disabled="disableBtn">Click Me</button>
+
+</body>
+</html>

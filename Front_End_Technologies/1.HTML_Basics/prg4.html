@@ -1,0 +1,61 @@
+<!--(4) Use pseudo classes and pseudo elements in your webpage-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Pseudo Elements</title>
+    <style>
+        /* Pseudo class */
+        a:hover {
+            color: red;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Pseudo element */
+        p::first-letter {
+            font-size: 30px;
+            color: green;
+            font-weight: bold;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Pseudo Classes and Pseudo Elements Example</h1>
+
+    <a href="#">Hover over this link</a>
+    <br><br>
+
+    <label>Click inside the box:</label>
+    <input type="text" placeholder="Focus here">
+    <br><br>
+
+    <h2>Heading Example</h2>
+
+    <p>This paragraph uses the first-letter pseudo element.</p>
+
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ul>
+
+</body>
+</html>

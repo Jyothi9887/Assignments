@@ -1,0 +1,32 @@
+<!-- 2. Show the javascript validation. When you click submit, the text box doesn't need to be empty. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Validation</title>
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value;
+
+            if (name == "") {
+                alert("Text box should not be empty!");
+                return false;
+            } else {
+                alert("Form submitted successfully!");
+                return true;
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <h2>JavaScript Validation Example</h2>
+
+    <form onsubmit="return validateForm()">
+        Enter Name:
+        <input type="text" id="name">
+        <input type="submit" value="Submit">
+    </form>
+
+</body>
+</html>

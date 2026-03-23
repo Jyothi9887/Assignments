@@ -1,0 +1,84 @@
+<!-- 3. Use all the HTML5 tags and develop a web page: article, aside, figcaption, figure, footer, header, hgroup, mark, nav, section, time -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML5 Semantic Tags</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header, nav, section, article, aside, footer {
+            border: 1px solid black;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: blue;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        img {
+            width: 300px;
+            height: 200px;
+        }
+
+        aside {
+            background-color: #f0f0f0;
+        }
+
+        mark {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <hgroup>
+            <h1>HTML5 Semantic Elements</h1>
+            <h2>Example Web Page</h2>
+        </hgroup>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Main Section</h2>
+
+        <article>
+            <h3>Article Title</h3>
+            <p>This is an <mark>important</mark> article published on 
+                <time datetime="2026-03-23">March 23, 2026</time>.
+            </p>
+        </article>
+
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0kr5b5sxYqLRQuDCVEoJM4yJhAsNSWK2xVg&s" alt="Sample Image">
+            <figcaption>This is the figure caption.</figcaption>
+        </figure>
+    </section>
+
+    <aside>
+        <h3>Aside Section</h3>
+        <p>This is extra information shown in the aside section.</p>
+    </aside>
+
+    <footer>
+        <p>&copy; 2026 Semantic Elements Example</p>
+    </footer>
+
+</body>
+</html>

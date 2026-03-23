@@ -1,0 +1,76 @@
+<!-- 3. Add positions to CSS block (static, relative, fixed, absolute and sticky). -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positions</title>
+    <style>
+        .static {
+            position: static;
+            background-color: lightblue;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .relative {
+            position: relative;
+            left: 30px;
+            background-color: lightgreen;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        .fixed {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background-color: pink;
+            padding: 10px;
+        }
+
+        .parent {
+            position: relative;
+            width: 300px;
+            height: 150px;
+            background-color: lightgray;
+            margin: 20px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 20px;
+            left: 50px;
+            background-color: orange;
+            padding: 10px;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0;
+            background-color: yellow;
+            padding: 10px;
+        }
+
+        .space {
+            height: 1000px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sticky">I am Sticky</div>
+
+    <div class="static">This is Static Position</div>
+    <div class="relative">This is Relative Position</div>
+
+    <div class="parent">
+        Parent Block
+        <div class="absolute">This is Absolute Position</div>
+    </div>
+
+    <div class="fixed">I am Fixed</div>
+
+    <div class="space"></div>
+
+</body>
+</html>

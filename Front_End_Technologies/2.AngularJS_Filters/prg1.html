@@ -1,0 +1,42 @@
+<!--(1) Program to apply various filters like date, uppercase, lowercase, number etc. and also a custom filter-->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Filters Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="myController">
+
+    <h2>AngularJS Built-in and Custom Filters</h2>
+
+    <p><b>Original Name:</b> {{ name }}</p>
+    <p><b>Uppercase:</b> {{ name | uppercase }}</p>
+    <p><b>Lowercase:</b> {{ name | lowercase }}</p>
+
+    <p><b>Today's Date:</b> {{ today | date:'dd-MM-yyyy' }}</p>
+
+    <p><b>Original Number:</b> {{ amount }}</p>
+    <p><b>Formatted Number:</b> {{ amount | number:2 }}</p>
+
+    <p><b>Custom Filter (Reverse Name):</b> {{ name | reverseString }}</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.controller("myController", function($scope) {
+            $scope.name = "Jyothi";
+            $scope.today = new Date();
+            $scope.amount = 12345.6789;
+        });
+
+        // Custom filter
+        app.filter("reverseString", function() {
+            return function(input) {
+                if (!input) return "";
+                return input.split("").reverse().join("");
+            };
+        });
+    </script>
+
+</body>
+</html>

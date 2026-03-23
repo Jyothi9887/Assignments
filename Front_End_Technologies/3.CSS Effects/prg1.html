@@ -1,0 +1,45 @@
+<!-- 1. Apply CSS shadow effects like for image box and hover a cursor. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Shadow Effects</title>
+    <style>
+        .box {
+            width: 250px;
+            height: 150px;
+            background-color: lightblue;
+            margin: 30px;
+            padding: 20px;
+            box-shadow: 5px 5px 10px gray;
+            cursor: pointer;
+        }
+
+        .box:hover {
+            box-shadow: 10px 10px 20px black;
+            background-color: lightgreen;
+        }
+
+        img {
+            width: 350px;
+            height: 250px;
+            box-shadow: 5px 5px 10px gray;
+            margin: 30px;
+        }
+
+        img:hover {
+            box-shadow: 10px 10px 20px red;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>CSS Shadow Effects</h2>
+
+    <div class="box">Hover over this box</div>
+
+    <img src="rose.webp" alt="Sample Image">
+
+</body>
+</html>

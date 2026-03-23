@@ -1,0 +1,36 @@
+<!-- 5. Add some more properties to an existing function using object prototypes. -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prototype Example</title>
+    <script>
+        function Student(name, age) {
+            this.name = name;
+            this.age = age;
+        }
+
+        // Adding new property using prototype
+        Student.prototype.course = "B.Tech";
+
+        // Adding new method using prototype
+        Student.prototype.details = function() {
+            return "Name: " + this.name + ", Age: " + this.age + ", Course: " + this.course;
+        };
+
+        function showStudent() {
+            let s1 = new Student("Jyothi", 21);
+            document.getElementById("output").innerHTML = s1.details();
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Prototype Example</h2>
+
+    <button onclick="showStudent()">Show Student Details</button>
+
+    <p id="output"></p>
+
+</body>
+</html>

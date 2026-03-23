@@ -1,0 +1,28 @@
+<!--(4) Create object "person" and display properties using 2 different ways-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Object Properties Access Example</title>
+</head>
+<body>
+    <h2>JavaScript Object Access Example</h2>
+    <p id="output"></p>
+
+    <script>
+        let person = {
+            firstname: "Jyothi",
+            lastname: "Vare"
+        };
+
+        let text = "";
+
+        // Dot notation
+        text += "Using Dot Notation: " + person.firstname + " " + person.lastname + "<br>";
+
+        // Bracket notation
+        text += "Using Bracket Notation: " + person["firstname"] + " " + person["lastname"];
+
+        document.getElementById("output").innerHTML = text;
+    </script>
+</body>
+</html>

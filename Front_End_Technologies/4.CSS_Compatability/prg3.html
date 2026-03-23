@@ -1,0 +1,54 @@
+<!-- 3. Create a grid with of different types -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid Example</title>
+    <style>
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            gap: 10px;
+            background-color: lightgray;
+            padding: 10px;
+        }
+
+        .grid-item {
+            background-color: lightblue;
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .grid-container-2 {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 10px;
+            background-color: lightyellow;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Grid Type 1: Equal Columns</h2>
+    <div class="grid-container">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item">3</div>
+        <div class="grid-item">4</div>
+        <div class="grid-item">5</div>
+        <div class="grid-item">6</div>
+    </div>
+
+    <h2>Grid Type 2: Different Column Sizes</h2>
+    <div class="grid-container-2">
+        <div class="grid-item">A</div>
+        <div class="grid-item">B</div>
+        <div class="grid-item">C</div>
+    </div>
+
+</body>
+</html>

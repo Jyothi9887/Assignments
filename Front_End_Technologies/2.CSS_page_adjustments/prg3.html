@@ -1,0 +1,51 @@
+<!--(3) Long page with “Go to bottom” and “Go to top” + smooth scroll-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smooth Scroll Navigation</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .section {
+            height: 800px;
+            padding-top: 50px;
+        }
+
+        #top {
+            background-color: lightblue;
+        }
+
+        #bottom {
+            background-color: lightgreen;
+        }
+
+        a {
+            display: inline-block;
+            margin: 20px;
+            font-size: 20px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="top" class="section">
+        <h1>Top of the Page</h1>
+        <a href="#bottom">Click to go to bottom of page</a>
+    </div>
+
+    <div id="bottom" class="section">
+        <h1>Bottom of the Page</h1>
+        <a href="#top">Click to go to top of page</a>
+    </div>
+
+</body>
+</html>

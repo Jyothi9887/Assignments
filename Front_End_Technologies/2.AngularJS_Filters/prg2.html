@@ -1,0 +1,53 @@
+<!--(2) Program with various services like $location, $http, $timeout and also use custom service-->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS Services Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="myController">
+
+    <h2>AngularJS Services Example</h2>
+
+    <p><b>Current URL:</b> {{ currentUrl }}</p>
+    <p><b>Timeout Message:</b> {{ timeoutMessage }}</p>
+    <p><b>Custom Service Message:</b> {{ customMessage }}</p>
+    <p><b>HTTP Data:</b> {{ httpData }}</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        // Custom Service
+        app.service("myCustomService", function() {
+            this.getMessage = function() {
+                return "Hello from Custom Service!";
+            };
+        });
+
+        app.controller("myController", function($scope, $location, $timeout, $http, myCustomService) {
+
+            // $location service
+            $scope.currentUrl = $location.absUrl();
+
+            // $timeout service
+            $scope.timeoutMessage = "Waiting for 3 seconds...";
+            $timeout(function() {
+                $scope.timeoutMessage = "This message appeared after 3 seconds!";
+            }, 3000);
+
+            // Custom service
+            $scope.customMessage = myCustomService.getMessage();
+
+            // $http service (sample GET request)
+            $http.get("https://jsonplaceholder.typicode.com/posts/1")
+                .then(function(response) {
+                    $scope.httpData = response.data.title;
+                })
+                .catch(function(error) {
+                    $scope.httpData = "HTTP request failed.";
+                });
+        });
+    </script>
+
+</body>
+</html>

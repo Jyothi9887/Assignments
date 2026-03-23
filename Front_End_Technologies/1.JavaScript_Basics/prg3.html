@@ -1,0 +1,27 @@
+<!--(3) Program with FOR/IN loop-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For/In Loop Example</title>
+</head>
+<body>
+    <h2>JavaScript FOR/IN Loop Example</h2>
+    <p id="output"></p>
+
+    <script>
+        let person = {
+            firstName: "Jyothi",
+            lastName: "Vare",
+            age: 21
+        };
+
+        let text = "";
+
+        for (let key in person) {
+            text += key + " : " + person[key] + "<br>";
+        }
+
+        document.getElementById("output").innerHTML = text;
+    </script>
+</body>
+</html>

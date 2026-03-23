@@ -1,0 +1,60 @@
+<!--(3) Program to show various HTTP methods like get(), post() and properties like .config, .data, .status-->
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>AngularJS HTTP Methods Example</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+<body ng-controller="myController">
+
+    <h2>AngularJS HTTP GET and POST Example</h2>
+
+    <button ng-click="makeGetRequest()">GET Request</button>
+    <button ng-click="makePostRequest()">POST Request</button>
+
+    <h3>Response Details:</h3>
+    <p><b>Status:</b> {{ status }}</p>
+    <p><b>Data:</b> {{ data }}</p>
+    <p><b>Config URL:</b> {{ configUrl }}</p>
+
+    <script>
+        var app = angular.module("myApp", []);
+
+        app.controller("myController", function($scope, $http) {
+
+            $scope.makeGetRequest = function() {
+                $http.get("https://jsonplaceholder.typicode.com/posts/1")
+                    .then(function(response) {
+                        $scope.status = response.status;
+                        $scope.data = JSON.stringify(response.data);
+                        $scope.configUrl = response.config.url;
+                    })
+                    .catch(function(error) {
+                        $scope.status = error.status;
+                        $scope.data = "GET request failed";
+                        $scope.configUrl = "N/A";
+                    });
+            };
+
+            $scope.makePostRequest = function() {
+                $http.post("https://jsonplaceholder.typicode.com/posts", {
+                    title: "AngularJS",
+                    body: "POST Example",
+                    userId: 1
+                })
+                .then(function(response) {
+                    $scope.status = response.status;
+                    $scope.data = JSON.stringify(response.data);
+                    $scope.configUrl = response.config.url;
+                })
+                .catch(function(error) {
+                    $scope.status = error.status;
+                    $scope.data = "POST request failed";
+                    $scope.configUrl = "N/A";
+                });
+            };
+        });
+    </script>
+
+</body>
+</html>
